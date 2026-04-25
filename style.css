@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e68900;
+}
+
+#pyramid {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.block {
+  width: 25px;
+  height: 25px;
+  margin: 2px;
+}
+
+/* Block styles */
+.brick {
+  background: #b22222;
+}
+
+.coin {
+  background: gold;
+  border-radius: 50%;
+}
+
+.classic {
+  background: white;
+}
+
+.block {
+  width: 25px;
+  height: 25px;
+  margin: 2px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}

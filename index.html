@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mario Pyramid Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🍄 Mario Pyramid Builder</h1>
+
+    <div class="controls">
+      <label>Height:</label>
+      <input type="number" id="height" min="1" max="20" value="5">
+
+      <label>Block Style:</label>
+      <select id="blockType">
+        <option value="brick">Brick</option>
+        <option value="coin">Coin</option>
+        <option value="classic">Classic</option>
+        <option value="mario">Mario Pixel</option>
+      </select>
+
+      <label>Pyramid Mode:</label>
+      <select id="mode">
+        <option value="double">Double (CS50)</option>
+        <option value="single">Single</option>
+      </select>
+
+      <div class="buttons">
+        <button onclick="generatePyramid()">Build Pyramid</button>
+        <button onclick="toggleTheme()">Toggle Theme</button>
+      </div>
+    </div>
+
+    <div id="pyramid"></div>
+  </div>
+
+  <!-- Sound -->
+  <audio id="buildSound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
